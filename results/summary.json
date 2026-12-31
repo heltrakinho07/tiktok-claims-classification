@@ -1,0 +1,91 @@
+{
+  "accuracy": 0.5313073094052921,
+  "balanced_accuracy": 0.6605267449445531,
+  "roc_auc": 0.6645699375640667,
+  "average_precision": 0.1031652095089844,
+  "baseline": 0.9371233953366518,
+  "cm": [
+    [
+      1834,
+      1743
+    ],
+    [
+      46,
+      194
+    ]
+  ],
+  "report": {
+    "not verified": {
+      "precision": 0.975531914893617,
+      "recall": 0.512720156555773,
+      "f1-score": 0.6721641927799157,
+      "support": 3577.0
+    },
+    "verified": {
+      "precision": 0.10015487867836861,
+      "recall": 0.8083333333333333,
+      "f1-score": 0.178226917776757,
+      "support": 240.0
+    },
+    "accuracy": 0.5313073094052921,
+    "macro avg": {
+      "precision": 0.5378433967859928,
+      "recall": 0.6605267449445531,
+      "f1-score": 0.42519555527833636,
+      "support": 3817.0
+    },
+    "weighted avg": {
+      "precision": 0.9204911790561373,
+      "recall": 0.5313073094052921,
+      "f1-score": 0.6411070940110506,
+      "support": 3817.0
+    }
+  },
+  "cleaned_rows": 19084,
+  "cleaned_counts": {
+    "not verified": 17884,
+    "verified": 1200
+  },
+  "train_rows": 15267,
+  "balanced_train_rows": 28614,
+  "test_rows": 3817,
+  "selected_features": [
+    "claim_status",
+    "author_ban_status",
+    "video_duration_sec",
+    "text_length",
+    "video_view_count"
+  ],
+  "coefficients": [
+    {
+      "feature": "video_duration_sec",
+      "log_odds": -0.012109528000031866,
+      "odds_ratio": 0.9879634972697596
+    },
+    {
+      "feature": "text_length",
+      "log_odds": -0.004421574680104155,
+      "odds_ratio": 0.9955881860899314
+    },
+    {
+      "feature": "video_view_count",
+      "log_odds": 0.00689091418377413,
+      "odds_ratio": 1.0069147111624945
+    },
+    {
+      "feature": "claim_status_opinion",
+      "log_odds": 1.6424265530942568,
+      "odds_ratio": 5.167693994280832
+    },
+    {
+      "feature": "author_ban_status_banned",
+      "log_odds": -0.3575470938166788,
+      "odds_ratio": 0.6993897612339515
+    },
+    {
+      "feature": "author_ban_status_under review",
+      "log_odds": -0.24053432346185974,
+      "odds_ratio": 0.7862076596163771
+    }
+  ]
+}
